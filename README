@@ -1,0 +1,34 @@
+Node.js Custom Static Server
+
+A custom static file server built using Node.js core modules without using external frameworks.
+
+The server handles incoming HTTP requests, identifies requested resources, determines the appropriate MIME type, reads files from the file system, and sends HTTP responses to the client.
+
+Key Features
+
+- Creates an HTTP server using the Node.js HTTP module
+- Serves static HTML, CSS, JavaScript, and image files
+- Detects file extensions and assigns appropriate MIME types
+- Handles file system operations
+- Returns a 404 response when a requested file is not found
+- Listens for incoming client requests on a specified port
+
+Technologies and Concepts
+
+- Node.js
+- HTTP module
+- File System module
+- Path module
+- MIME types
+- HTTP request and response handling
+- Static file serving
+
+How to Run
+
+node server.js
+
+Open the application in the browser using:
+
+localhost:3001
+
+This project was built to understand how web servers handle client requests, serve static resources, manage content types, and send HTTP responses using Node.js core modules.
